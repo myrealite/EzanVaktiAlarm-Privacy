@@ -19,13 +19,14 @@ footer{max-width:920px;margin:0 auto;padding:24px;color:#526a60;border-top:1px s
 <div class="hero"><h1>EzanVaktiAlarm — Veri Silme Talebi</h1><p>Uygulamadaki kayıtları nasıl silebileceğiniz ve kişisel verilerinizle ilgili nasıl talepte bulunabileceğiniz hakkında bilgiler.</p></div></header>
 <main><article><div class="metadata"><strong>Uygulama:</strong> EzanVaktiAlarm (<code>com.ezanvaktialarm.app</code>)<br>
 <strong>Geliştirici:</strong> Myrealite Software Development<br>
-<strong>Son güncelleme:</strong> 19 Kasım 2026<br>
+<strong>Son güncelleme:</strong> 8 Aralık 2026<br>
 <strong>İletişim:</strong> <a href="mailto:myrealitesoftdev@gmail.com">myrealitesoftdev@gmail.com</a></div>
 <h2>1. Veri silme talebi gönderin</h2>
 <p>Verilerinizin silinmesini veya veri işleme hakkında bilgi almayı talep etmek için aşağıdaki e-posta bağlantısını kullanabilirsiniz. EzanVaktiAlarm'da uygulama hesabı ve kullanıcı adı/şifreyle oturum açma bulunmaz; hesap silme yerine kişisel veri ve uygulama kaydı silme taleplerini değerlendiriyoruz.</p>
 <p><a class="button" href="mailto:myrealitesoftdev@gmail.com?subject=EzanVaktiAlarm%20-%20Veri%20Silme%20Talebi">Veri silme talebi için e-posta gönder</a></p>
 <p>E-posta uygulamanız açılmazsa <a href="mailto:myrealitesoftdev@gmail.com">myrealitesoftdev@gmail.com</a> adresine konu satırı <strong>EzanVaktiAlarm - Veri Silme Talebi</strong> olacak şekilde yazın. Talebinizde hangi veri türleri için yardım istediğinizi belirtmeniz yeterlidir. Parola, doğrulama kodu, konum geçmişi veya zikir kayıtlarınızı göndermeyin. E-posta gönderimi kullanıcı tarafından gerçekleştirilir.</p>
-<h2>2. Cihazdaki kayıtları kendiniz silin</h2>
+<h2>2. Konum rızasını geri alma ve cihazdaki kayıtları silme</h2>
+<p>Güncel sürümlerde Ayarlar → İzin ve Erişim bölümünden konum rızasını geri alabilirsiniz. Bu işlem konum edinimi ve ilgili aktarımı durdurur, iki akıllı sessizlik otomasyonunu kapatır ve etkin seyahat takibini duraklatır. Kayıtlı yerleri, manuel vakitleri, alarm ve zikir kayıtlarını silmez. Yeniden rıza vermek takibi kendiliğinden açmaz. Android izinlerini ayrıca Android ayarlarından yönetebilirsiniz. Daha eski sürümlerde ekran ve seçenekler farklı olabilir.</p>
 <ul>
 <li><strong>Tekil kayıtlar:</strong> Uygulamanın ilgili ekranlarından alarm, hatırlatma, kayıtlı konum veya zikir kayıtlarını yönetebilir/silebilirsiniz. Silme seçeneği olmayan kayıtlar için sonraki yöntemi kullanın.</li>
 <li><strong>Tüm yerel kayıtlar:</strong> Android cihazınızda <strong>Ayarlar → Uygulamalar → EzanVaktiAlarm → Depolama → Verileri sil</strong> yolunu izleyin. Cihaz modeline göre menü adları değişebilir. Bu işlem uygulamanın cihazda tuttuğu tercih, alarm, konum ve zikir kayıtları gibi yerel verileri sıfırlar ve geri alınamaz.</li>
@@ -34,12 +35,13 @@ footer{max-width:920px;margin:0 auto;padding:24px;color:#526a60;border-top:1px s
 <h2>3. Silinebilen ve başka yerde kalan veriler</h2>
 <ul>
 <li><strong>Cihazdan silinebilenler:</strong> Yerel namaz vakti önbelleği, alarm ve hatırlatma tercihleri, zikir kayıtları, uygulama ayarları, yerel kayıtlı konumlar ve sessizlik bölgeleri.</li>
+<li><strong>Yedekler:</strong> Dışa aktarılan yedekler konum, alarm, zikir, ayar ve ilgili dosyaları içerebilir. İhtiyaç yoksa kaydedildikleri yerden silin; güncel yedek geri yükleme işlemi konum rızasını veya Android izinlerini geri getirmez ve takibi otomatik başlatmaz.</li>
 <li><strong>Ayrıca silmeniz gerekenler:</strong> Kullanıcının seçtiği konuma kaydedilen dışa aktarılmış yedekler, başka uygulamalarla paylaşılan dosyalar ve gönderilmiş e-postalar. Bunlar ilgili depolama/uygulama hesabından ayrı silinir.</li>
-<li><strong>Üçüncü taraflar:</strong> Diyanet ve OpenStreetMap/Overpass/rota hizmetlerine yapılmış ağ isteklerine ait olası bağlantı kayıtları ilgili hizmetlerin kendi saklama/silme kurallarına tabidir. Bu kayıtları geliştirici doğrudan silemeyebilir.</li>
+<li><strong>Üçüncü taraflar:</strong> Diyanet, OpenStreetMap, Overpass, rota, cihaz adres hizmeti ve seçilen harita hizmetlerine yapılmış ağ isteklerine ait olası bağlantı kayıtları ilgili hizmetlerin kendi saklama/silme kurallarına tabidir. Bu kayıtları geliştirici doğrudan silemeyebilir.</li>
 </ul>
 <h2>4. Saklama süreleri</h2>
 <p>Yerel uygulama verileri, siz tek tek silene, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar cihazda kalabilir. Kullanıcının dışa aktardığı dosyalar, kullanıcı bunları silene kadar seçilmiş depolama alanında kalabilir. <strong>Uygulama için 90 gün içinde otomatik veri silme garantisi verilmez.</strong></p>
-<p>Geliştiriciye gönderdiğiniz destek ve veri silme e-postaları talebin değerlendirilmesi ve yanıtlanması için işlenir. İlgili yazışmaların saklanması, gerekli destek süreci ve varsa geçerli yasal yükümlülüklerle sınırlanmalıdır; burada tüm mesajlar için sabit bir otomatik silme süresi taahhüt edilmez. Üçüncü taraf servislerin saklama süreleri geliştirici tarafından belirlenmez.</p>
+<p>Geliştiriciye gönderdiğiniz destek ve veri silme e-postaları talebin değerlendirilmesi ve yanıtlanması için işlenir. İlgili yazışmalar, talebi değerlendirme, cevaplandırma, takip ve gerekli yasal yükümlülükler için ihtiyaç duyulan süre boyunca saklanır. Amaç sona erdiğinde ve saklama yükümlülüğü kalmadığında silinmelerini talep edebilirsiniz. Sabit bir otomatik silme süresi taahhüt edilmez. Üçüncü taraf servislerin saklama süreleri geliştirici tarafından belirlenmez.</p>
 <h2>5. Destek ve gizlilik</h2>
 <p>Silme talebinizin cihazınızda gerçekleştirmeniz gereken bir adıma bağlı olması halinde size uygulanabilir yönergeler sağlanır. Geliştiricinin elinde bulunmayan cihaz verilerini uzaktan silme imkânı yoktur. Gizlilik uygulamalarımızın ayrıntıları için <a href="privacy.html">EzanVaktiAlarm Gizlilik Politikası</a> sayfasına bakın.</p>
 <div class="notice"><strong>Not:</strong> Bu sayfa EzanVaktiAlarm kullanıcılarına yönelik kamuya açık bir bilgilendirme kaynağıdır. Gizli kaynak kodları, aktivasyon kodları veya kişisel kayıtlar içermez.</div>
